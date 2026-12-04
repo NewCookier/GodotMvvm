@@ -34,7 +34,9 @@ text = "新增"
 
 [node name="ItemList" type="ItemList" parent="VBoxContainer"]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 200)
 layout_mode = 2
+size_flags_vertical = 3
 
 [node name="BackButton" type="Button" parent="VBoxContainer"]
 unique_name_in_owner = true

@@ -1,4 +1,5 @@
-﻿using Infrastructure;
+﻿using Core;
+using Infrastructure;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using System;

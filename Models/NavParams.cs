@@ -6,9 +6,11 @@ using System.Threading.Tasks;
 
 namespace Models
 {
+
+    public record BPageParam(int AId, string AName);   // A → B 传的参数
+    public record CPageParam(int AId, string AName);   // A → C 传的参数
     public class NavParams
     {
-        public record BPageParam(int AId, string AName);   // A → B 传的参数
-        public record CPageParam(int AId, string AName);   // A → C 传的参数
+
     }
 }

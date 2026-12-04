@@ -30,8 +30,7 @@ namespace GodotApp
 
             Services = sc.BuildServiceProvider();
 
-            using (var db = Services.GetRequiredService<IDbContextFactory<AppDbContext>>().CreateDbContext())
-                db.Database.EnsureCreated();
+            using (var db = Services.GetRequiredService<IDbContextFactory<AppDbContext>>().CreateDbContext()) db.Database.EnsureCreated();
 
             var nav = Services.GetRequiredService<GodotNavigationService>();
             nav.Register<AViewModel>("res://AView.tscn");
@@ -42,9 +41,7 @@ namespace GodotApp
         public override void _Ready()
         {
             // 等主场景就绪后再跳转
-            Callable.From(() =>
-                Services.GetRequiredService<INavigationService>().NavigateTo<AViewModel>()
-            ).CallDeferred();
+            Callable.From(() =>Services.GetRequiredService<INavigationService>().NavigateTo<AViewModel>()).CallDeferred();
         }
     }
 }
